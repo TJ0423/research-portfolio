@@ -1,0 +1,22 @@
+{
+  "source_record": "supervisor-pr6-review-fixes-20261122T160437Z",
+  "type": "saved team development evaluation",
+  "single_questions": {
+    "successes": 48,
+    "n": 50
+  },
+  "conversations": {
+    "successes": 9,
+    "n": 15
+  },
+  "conversation_turns": {
+    "successes": 29,
+    "n": 38
+  },
+  "limitations": [
+    "Small developmental benchmark, not independent production evaluation",
+    "Different units must not be pooled",
+    "Earlier run scored 49/50 singles and 11/15 conversations; improvement is not established",
+    "Software regression tests do not measure answer accuracy"
+  ]
+}
